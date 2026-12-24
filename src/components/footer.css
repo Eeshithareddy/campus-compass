@@ -14,34 +14,30 @@
   height: 80px;
 }
 
-.nav-item-active{
-  color: #2563EB;
-  font-weight: 600;
-}
-
-.nav-item-active span{
-  font-size: 40px;
-}
-
-.nav-item-active p{
-  font-size: 15px;
-  
-}
-
-.nav-item{
+.nav-item1,.nav-item2,.nav-item3{
   cursor: pointer;
   transition: 0.2s ease;
+  color: black;
 }
 
-.nav-item:hover{
+.nav-item1,.nav-item2,.nav-item3:hover{
   color: #2563EB;
 }
 
-.nav-item span{
-  font-size: 25px;
+.nav-item1{
+    font-size: 36px;
 }
 
-.nav-item p{
+.nav-item2 span{
+    font-size: 36px;
+}
+
+.nav-item3 span{
+    font-size:32px;
+}
+
+
+.nav-item1,.nav-item2,.nav-item3 p{
   font-size: 15px;
  
 }

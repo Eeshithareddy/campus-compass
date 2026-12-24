@@ -1,0 +1,358 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #F5F7FA;
+  max-width: none;
+  width: 100%;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+ 
+}
+
+/* Main Content */
+
+.main-content {
+  flex: 1;
+  padding: 20px 20px;
+  background-color: #F7F9FC;
+  padding-bottom: 100px;
+  padding-top: 200px;
+  max-width: none;
+  width: 100%;
+}
+
+/* Service Heading */
+
+.service-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.popular {
+  color: #173B65;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.view {
+  color: #2878C8;
+  background: transparent;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.view:hover {
+  color: #173B65;
+  transform: translateX(4px);
+}
+
+/* Service Buttons */
+
+.service-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.ser-btn {
+  width: 100%;
+  min-height: 70px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 15px;
+  padding: 5px 10px;
+  background-color: #FFFFFF;
+  border: 1px solid #E1E8F0;
+  border-radius: 12px;
+  cursor: pointer;
+  text-align: left;
+  transition: 0.2s ease;
+}
+
+/* Service Icons */
+
+.ser-logo {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #E1ECF8;
+  border-radius: 10px;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+/* Service Names */
+
+.ser-btn p:first-of-type {
+  flex: 1;
+  color: #173b65;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.ser-btn p:last-of-type {
+  color: #2878C8;
+  font-size: 18px;
+  margin: 0;
+}
+
+/* Hover Effect */
+
+.ser-btn:hover {
+  background-color: #EAF2FB;
+  border-color: #2878C8;
+  transform: translateY(-2px);
+}
+
+.Category-title{
+    color: #173b65;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.Category-btns{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 20px;
+  row-gap: 20px;
+}
+
+.cat-btn{
+  min-width: 150px;
+  min-height: 120px;
+  text-align: center;
+  background-color: #FFFFFF;
+  border: 1px solid #E1E8F0;
+  border-radius: 10px;
+  transition: 0.2s ease;
+  cursor: pointer;
+}
+
+.cat-btn:hover{
+  background-color: #EAF2FB;
+  border-color: #2878C8;
+  transform: translateY(-2px);
+}
+
+.cat-logo{
+  font-size: 32px;
+  margin-bottom: 5px;
+}
+
+.cat-name{
+  font-size: 18px;
+  font-weight: 600;
+  color: #173B65;
+}
+
+
+
+
+
+/* Tablet screens */
+@media (min-width: 600px) and (max-width: 1024px) {
+
+  /* Header */
+  .Logo {
+    min-height: 80px;
+    padding: 15px 30px;
+  }
+
+  .Logo-icon {
+    width: 150px;
+  }
+
+  /* Main content */
+  .main-content {
+    padding: 200px 30px 110px;
+  }
+
+
+
+  /* Popular services */
+  .service-btns{
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .ser-btn {
+    padding: 25px;
+  }
+
+  .ser-btn p{
+    font-size: 20px;
+  }
+
+  /* Browse categories */
+  .Category-btns {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+
+  .cat-btn{
+    padding: 25px;
+  }
+
+  /* Footer */
+  .bottom {
+    min-height: 75px;
+  }
+
+  .nav-item span {
+    font-size: 24px;
+  }
+
+  .nav-item p {
+    font-size: 13px;
+  }
+}
+
+/* Desktop screens */
+@media (min-width: 1025px) {
+
+  /* Header */
+  .Logo {
+    min-height: 90px;
+    padding: 15px 60px;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    border-radius: 0;
+  }
+
+  .Logo1 {
+    gap: 20px;
+  }
+
+  .Logo-icon {
+    width: 65px;
+    height: 65px;
+  }
+
+  .LogoName h1 {
+    font-size: 28px;
+  }
+
+  .LogoName p {
+    font-size: 14px;
+  }
+
+  /* Search bar */
+  .search-section {
+    width: 100%;
+  }
+
+  .search-input {
+    height: 48px;
+    font-size: 15px;
+  }
+
+  /* Main content */
+  .main-content {
+    width: 100%;
+    padding: 120px clamp(40px, 6vw, 90px) 120px;
+    padding-bottom: 100px;
+    padding-top: 200px;
+  }
+
+  /* Popular services heading */
+  .popular {
+    font-size: 28px;
+  }
+
+  .view {
+    font-size: 16px;
+  }
+
+  /* Popular services */
+  .service-btns {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+  }
+
+  .ser-btn {
+    min-height: 100px;
+    padding: 15px;
+  }
+
+  .ser-logo {
+    width: 55px;
+    height: 55px;
+    font-size: 26px;
+  }
+
+  .ser-btn p:first-of-type {
+    font-size: 17px;
+  }
+
+  /* Browse categories */
+  .Category-title {
+    font-size: 28px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+  }
+
+  .Category-btns {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+  }
+
+  .cat-btn {
+    min-width: 0;
+    min-height: 160px;
+    padding: 25px;
+  }
+
+  .cat-logo {
+    font-size: 38px;
+    padding-bottom: 20px;
+  }
+
+  .cat-name {
+    font-size: 19px;
+  }
+
+  /* Footer */
+  .bottom {
+    height: 85px;
+  }
+
+  .nav-item1,.nav-item2 span{
+    font-size: 36px;
+  }
+
+  .nav-item3 span{
+    font-size: 32px;
+  }
+
+  .nav-item1 p{
+    column-gap: #2563EB;
+    font-size: 15px;
+  }
+}
+

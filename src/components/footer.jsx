@@ -4,15 +4,15 @@ function footer(){
     return(
     <>
     <footer className="bottom">
-      <div className="nav-item-active">
+      <div className="nav-item1">
         <span>⌂</span>
         <p>Home</p>
       </div>
-      <div className="nav-item">
+      <div className="nav-item2">
         <span> ⊞</span>
         <p>View All</p>
       </div>
-      <div className="nav-item">
+      <div className="nav-item3">
         <span>☐≣</span>
         <p>Checklist</p>
       </div>

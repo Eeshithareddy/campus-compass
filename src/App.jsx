@@ -1,63 +1,32 @@
+
 import './App.css'
+
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+
 import Navbar from './components/navbar.jsx'
 import Footer from './components/footer.jsx'
 
+import Home from './pages/Home.jsx'
+import Allservice from './pages/Allservice.jsx'
+
 function App() {
   return (
-    <>
-    <div className="app">
+    <BrowserRouter>
+      <div className="app">
 
-    <Navbar />
+        <Navbar />
 
-    <main className="main-content">
-      <div className="service-title">
-        <h2 className="popular">Popular Services</h2>
-        <button className="view">View All➝</button>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/services" element={<Allservice />} />
+        </Routes>
+
+        <Footer />
+
       </div>
-      <div className="service-btns">
-        <button className="ser-btn">
-          <span className="ser-logo">📚</span>
-          <p>Bonafide Certificates</p>
-          <p>❯</p>
-        </button>
-        <button className="ser-btn">
-          <span className="ser-logo">₹</span>
-          <p>Fee Payment</p>
-          <p>❯</p>
-        </button>
-        <button className="ser-btn">
-          <span className="ser-logo">🎓</span>
-          <p>Scholarship Applications</p>
-          <p>❯</p>
-        </button>
-      </div>
-
-
-      <div className="Category-title">Browse by Category</div>
-      <div className="Category-btns">
-        <button className="cat-btn">
-          <span className="cat-logo">🎓</span>
-          <p className="cat-name">Certificates and Grades</p>
-        </button>
-        <button className="cat-btn">
-          <span className="cat-logo">💳</span>
-          <p className="cat-name">ID Card and Replacement</p>
-        </button>
-        <button className="cat-btn">
-          <span className="cat-logo">₹</span>
-          <p className="cat-name">Fees and Scholarships</p>
-        </button>
-        <button className="cat-btn">
-          <span className="cat-logo">🏫</span>
-          <p className="cat-name">Hostel and complaints</p>
-        </button>
-      </div>     
-    </main>
-
-    <Footer />
-    </div>
-    </>
+    </BrowserRouter>
   )
 }
 
 export default App
+

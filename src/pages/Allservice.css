@@ -1,0 +1,230 @@
+
+/* =====================================
+   ALL SERVICES PAGE
+   MOBILE FIRST DESIGN
+===================================== */
+
+.main-content1{
+  width: 100%;
+  min-height: 100vh;
+  padding: 18px 22px 30px;
+  background-color: #f7f9fc;
+  box-sizing: border-box;
+  padding-top: 200px;
+  padding-bottom: 100px;
+}
+
+/* PAGE HEADING */
+
+.AS-title {
+  margin-bottom: 16px;
+}
+
+.AS-title h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1F2937;
+  margin: 5px;
+}
+
+/* SERVICES LIST */
+
+.ser-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+/* SERVICE CARD */
+
+.ser-btn1{
+  width: 100%;
+  min-height: 64px;
+  padding: 7px 11px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  background-color: #ffffff;
+  border: 1px solid #dce1e7;
+  border-radius: 11px;
+
+  text-align: left;
+  cursor: pointer;
+  box-sizing: border-box;
+
+  transition: all 0.2s ease;
+}
+
+/* SERVICE ICON */
+
+.ser-icon {
+  width: 49px;
+  height: 49px;
+  min-width: 49px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: #eaf2fa;
+  border: 1px solid #c4d1df;
+  border-radius: 10px;
+
+  font-size: 23px;
+}
+
+/* SERVICE TEXT */
+
+.ser-con {
+  flex: 1;
+  min-width: 0;
+}
+
+.ser-con h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1F2937;
+  margin: 0 0 3px;
+}
+
+.ser-con p {
+  font-size: 15px;
+  color: #526174;
+  margin: 0;
+  line-height: 1.35;
+}
+
+/* HOVER EFFECT */
+
+.ser-btn:hover {
+  border-color: #8bb5df;
+  box-shadow: 0 3px 10px rgba(25, 60, 100, 0.08);
+}
+
+
+/* =====================================
+   SMALL MOBILE SCREENS
+===================================== */
+
+@media (max-width: 360px) {
+
+  .all-services-page {
+    padding: 16px 14px 25px;
+  }
+
+  .AS-title h1 {
+    font-size: 21px;
+  }
+
+  .ser-btn {
+    gap: 9px;
+    padding: 7px;
+  }
+
+  .ser-icon {
+    width: 43px;
+    height: 43px;
+    min-width: 43px;
+    font-size: 20px;
+  }
+
+  .ser-con h3 {
+    font-size: 14px;
+  }
+
+  .ser-con p {
+    font-size: 11px;
+  }
+}
+
+
+/* =====================================
+   TABLET SCREENS
+===================================== */
+
+@media (min-width: 600px) {
+
+  .all-services-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 35px;
+  }
+
+  .AS-title h1 {
+    font-size: 27px;
+  }
+
+  .ser-btns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .ser-btn {
+    min-height: 80px;
+    padding: 12px;
+  }
+
+  .ser-icon {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+  }
+
+  .ser-con h3 {
+    font-size: 16px;
+  }
+
+  .ser-con p {
+    font-size: 13px;
+  }
+}
+
+
+/* =====================================
+   DESKTOP SCREENS
+===================================== */
+
+@media (min-width: 1024px) {
+
+  .all-services-page {
+    max-width: 1150px;
+    padding: 40px 45px;
+  }
+
+  .AS-title {
+    margin-bottom: 25px;
+  }
+
+  .AS-title h1 {
+    font-size: 30px;
+  }
+
+  .ser-btns {
+    gap: 20px;
+  }
+
+  .ser-btn {
+    min-height: 90px;
+    padding: 15px;
+    gap: 16px;
+  }
+
+  .ser-icon {
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
+    font-size: 25px;
+  }
+
+  .ser-con h3 {
+    font-size: 18px;
+  }
+
+  .ser-con p {
+    font-size: 14px;
+  }
+}
