@@ -1,23 +1,13 @@
 import './App.css'
-import logo from './assets/CampusCompassLogo.png'
+import Navbar from './components/navbar.jsx'
+import Footer from './components/footer.jsx'
 
 function App() {
   return (
     <>
     <div className="app">
-      <header className="Logo">
-        <div className="Logo1">
-          <img src={logo} alt="Campus Compass Logo" className="Logo-icon"/>
-          <div className="LogoName">
-            <h1>Campus Compass</h1>
-            <p>Your Campus,Made Simpler</p>
-          </div>
-        </div> 
-        <section className="search-section">
-          <input type="text" placeholder="🔍    Search for Campus Services..." className="search-input"/>
-        </section>
-      </header>
 
+    <Navbar />
 
     <main className="main-content">
       <div className="service-title">
@@ -64,25 +54,10 @@ function App() {
       </div>     
     </main>
 
-
-    <footer className="bottom">
-      <div className="nav-item-active">
-        <span>⌂</span>
-        <p>Home</p>
-      </div>
-      <div className="nav-item">
-        <span> ⊞</span>
-        <p>View All</p>
-      </div>
-      <div className="nav-item">
-        <span>☐≣</span>
-        <p>Checklist</p>
-      </div>
-    </footer>
+    <Footer />
     </div>
     </>
   )
 }
 
 export default App
-name
